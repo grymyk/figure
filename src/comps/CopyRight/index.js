@@ -2,8 +2,8 @@ import React from "react";
 import "./index.scss";
 
 function CopyRight() {
-	const name = 'grymyk@gmail.com';
-	const year = '2023';
+	const name = 'mykola@grymyk.com';
+	const year = '2026';
 
 	return (
 		<div className="footer">
