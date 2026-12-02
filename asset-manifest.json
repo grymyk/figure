@@ -1,14 +1,14 @@
 {
   "files": {
     "main.css": "/figure/static/css/main.232ada3a.css",
-    "main.js": "/figure/static/js/main.93023f42.js",
+    "main.js": "/figure/static/js/main.7d3ba0ea.js",
     "static/media/logo_atelier.jpg": "/figure/static/media/logo_atelier.cbf78479ab77f281ea18.jpg",
     "index.html": "/figure/index.html",
     "main.232ada3a.css.map": "/figure/static/css/main.232ada3a.css.map",
-    "main.93023f42.js.map": "/figure/static/js/main.93023f42.js.map"
+    "main.7d3ba0ea.js.map": "/figure/static/js/main.7d3ba0ea.js.map"
   },
   "entrypoints": [
     "static/css/main.232ada3a.css",
-    "static/js/main.93023f42.js"
+    "static/js/main.7d3ba0ea.js"
   ]
 }
